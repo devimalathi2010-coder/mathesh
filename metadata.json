@@ -1,0 +1,5 @@
+{
+  "name": "FitGenius AI",
+  "description": "An intelligent, personalized fitness companion that adapts to your body goals, provides real-time coaching via Gemini AI, and tracks your progress.",
+  "requestFramePermissions": []
+}
